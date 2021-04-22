@@ -2,7 +2,7 @@
 
 - 目的：Mock 数据是前端开发过程中必不可少的一环，是分离前后端开发的关键链路。通过预先模拟请求数据甚至逻辑，能够让前端开发独立自主，不会被服务端的开发所阻塞。
 - 原理：在项目启动的时候，为项目创建一个 node serve，同时注入 Mockjs，产生一套运行在本地的 API 数据接口服务，当客户端发送请求时，本地启动的 Mock 服务会自动匹配请求路径，如果有匹配到，将请求通过配置处理，直接返回数据（也可以通过函数重定向到另一个服务）。否则进入 proxy 代理到服务器。
-- 流程原理图：![流程原理图](./imgs/mock.png)
+- 流程原理图：![流程原理图](https://raw.githubusercontent.com/cherislive/snb-mock-middleware/main/docs/imgs/mock.png)
 
 ## 模块化的 Mock 文件
 
