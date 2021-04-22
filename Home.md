@@ -105,3 +105,6 @@ const waitTime = (time: number = 100) => {
   ...
 },
 ```
+
+## FAQ
+Move to: [issues](https://github.com/cherislive/snb-mock-middleware/issues)
